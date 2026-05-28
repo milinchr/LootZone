@@ -1,0 +1,201 @@
+/* Stiluri pentru pagina de contact: carduri de suport și formular de mesaj. */
+
+body {
+    background-color: #0b0e11;
+    color: #ffffff;
+    font-family: 'Open Sans', sans-serif;
+}
+
+.contact-page-wrapper {
+    margin-top: 140px !important;
+    margin-bottom: 120px !important;
+    min-height: 70vh;
+}
+
+.contact-main-title {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 3.5rem;
+    letter-spacing: 2px;
+    color: #ffffff;
+    margin-bottom: 0.5rem;
+}
+
+.tracking-wider {
+    letter-spacing: 1px;
+    font-size: 0.85rem;
+}
+
+.contact-quest-card {
+    background: #11171a;
+    border: 1px solid rgba(255, 255, 255, 0.03);
+    border-radius: 12px;
+    padding: 1.5rem;
+    display: flex;
+    align-items: flex-start;
+    gap: 1.25rem;
+    transition: transform 0.3s cubic-bezier(0.25, 0.8, 0.25, 1), border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.contact-quest-card:hover {
+    transform: translateX(8px); 
+    border-color: rgba(0, 242, 254, 0.3);
+    box-shadow: 0 0 20px rgba(0, 242, 254, 0.05);
+}
+
+.quest-icon-box {
+    width: 50px;
+    height: 50px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    transition: transform 0.3s ease;
+}
+
+.contact-quest-card:hover .quest-icon-box {
+    transform: scale(1.1) rotate(5deg);
+}
+
+.quest-icon-box i {
+    width: 24px;
+    height: 24px;
+}
+
+.cyan-neon { background: rgba(0, 242, 254, 0.1); color: #00f2fe; border: 1px solid rgba(0, 242, 254, 0.2); }
+.orange-neon { background: rgba(96, 69, 244, 0.14); color: #8f79ff; border: 1px solid rgba(96, 69, 244, 0.28); }
+.red-neon { background: rgba(255, 75, 75, 0.1); color: #ff4b4b; border: 1px solid rgba(255, 75, 75, 0.2); }
+
+.quest-content h3 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 1.4rem;
+    margin-bottom: 0.25rem;
+    letter-spacing: 0.5px;
+}
+
+.quest-tag {
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    display: block;
+    margin-bottom: 0.2rem;
+}
+
+.text-cyan { color: #00f2fe; }
+.text-orange { color: #8f79ff; }
+
+.quest-link {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.95rem;
+    transition: color 0.2s ease;
+}
+.quest-link:hover {
+    color: #00f2fe;
+}
+
+.terminal-form-container {
+    background: #11171a;
+    border: 1px solid rgba(255, 255, 255, 0.03);
+    border-radius: 12px;
+    padding: 2.2rem;
+    position: relative;
+}
+
+.terminal-dots .dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    display: inline-block;
+}
+.dot.red { background-color: #ff4b4b; }
+.dot.yellow { background-color: #53E6D4; }
+.dot.green { background-color: #6045F4; }
+
+.cyber-input-group {
+    display: flex;
+    flex-direction: column; 
+}
+
+.cyber-label {
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, 0.5);
+    margin-bottom: 0.6rem;
+    letter-spacing: 0.5px;
+}
+
+.cyber-input {
+    background-color: #0b0e11 !important;
+    border: 1px solid rgba(255, 255, 255, 0.06) !important;
+    color: #ffffff !important;
+    border-radius: 6px;
+    padding: 0.8rem 1rem;
+    font-size: 0.9rem;
+    transition: all 0.25s ease;
+}
+
+.cyber-input:focus {
+    outline: none;
+    border-color: #00f2fe !important; 
+    box-shadow: 0 0 12px rgba(0, 242, 254, 0.15);
+}
+
+.cyber-select {
+    cursor: pointer;
+    appearance: none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%23ffffff' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 1rem center;
+    padding-right: 2.5rem;
+}
+
+.btn-submit-terminal {
+    background: linear-gradient(135px, #00f2fe 0%, #4facfe 100%);
+    color: #0b0e11; 
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 1.3rem;
+    letter-spacing: 1px;
+    border: none;
+    padding: 0.8rem 2.5rem;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-weight: bold;
+}
+
+.btn-submit-terminal:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 0 25px rgba(0, 242, 254, 0.4);
+    color: #0b0e11;
+}
+
+.btn-submit-terminal.is-loading {
+    opacity: 0.9;
+    pointer-events: none;
+    filter: saturate(0.9);
+}
+
+.btn-submit-terminal.is-success {
+    background: linear-gradient(135deg, #53E6D4 0%, #6045F4 100%);
+    color: #081014;
+    box-shadow: 0 0 22px rgba(96, 69, 244, 0.35);
+}
+
+.contact-submit-burst {
+    position: fixed;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    pointer-events: none;
+    z-index: 3200;
+    animation: contactBurst 650ms ease-out forwards;
+}
+
+@keyframes contactBurst {
+    from { transform: translate(0, 0) scale(1); opacity: 1; }
+    to { transform: translate(var(--dx), var(--dy)) scale(0.2); opacity: 0; }
+}
+

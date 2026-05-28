@@ -1,0 +1,275 @@
+﻿<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LootZone | Evenimente & Cybersport</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/evenimente.css">
+</head>
+<body>
+
+    <header class="navbar navbar-expand-lg navbar-cyber fixed-top">
+        <div class="container-xl">
+            <a href="../index.html" class="navbar-logo-wrapper">
+                <img src="../images/logo.png" alt="LootZone Logo" class="navbar-brand-img">
+            </a>
+
+            <button class="navbar-toggler custom-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#lootzone-main-nav" aria-controls="lootzone-main-nav" aria-expanded="false" aria-label="Deschide meniul">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="lootzone-main-nav">
+                <ul class="nav-links mb-0">
+                    <li><a href="../index.html">Acasă</a></li>
+                    <li><a href="catalog.html">Catalog</a></li>
+                    <li><a href="promotii.html">Promoții</a></li>
+                    <li><a href="evenimente.html" class="active">Evenimente</a></li>
+                    <li><a href="contacte.html">Contact</a></li>
+                </ul>
+
+                <div class="nav-icons d-flex align-items-center">
+                    <div class="icon-item" onclick="location.href='cos.html'">
+                        <i data-lucide="shopping-cart" class="lucide-icon"></i>
+                        <span id="cart-count" class="badge-custom">0</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="events-hero-section">
+        <div class="container-xl h-100 d-flex align-items-center justify-content-center">
+            <div class="events-hero-content text-center">
+                <h1 class="events-main-title">Evenimente & Turnee</h1>
+                <p class="events-main-subtitle text-uppercase tracking-wider mx-auto">Rămâi conectat la pulsul gamingului din Moldova. Activități fizice și competiții digitale.</p>
+            </div>
+        </div>
+    </section>
+
+    <div class="container-xl events-page-wrapper mb-5">
+        
+        <section class="mb-5 pb-4">
+            <div class="d-flex align-items-center justify-content-center justify-content-md-start gap-3 mb-4">
+                <div class="section-accent-line d-none d-md-block"></div>
+                <h2 class="events-section-heading mb-0">Parteneriate & Evenimente Fizice</h2>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-lg-6">
+                    <div class="collab-card">
+                        <div class="collab-badge">LAN Party</div>
+                        
+                        <div class="collab-visual-placeholder rog-grand-finals"></div>
+                        
+                        <div class="collab-info p-4">
+                            <div class="collab-meta d-flex justify-content-between mb-2">
+                                <span class="collab-date"><i data-lucide="calendar" class="me-1"></i> 15 Iunie 2026</span>
+                                <span class="collab-location"><i data-lucide="map-pin" class="me-1"></i> Chișinău, Tekwill</span>
+                            </div>
+                            <h3>Arena LootZone Powered by ROG</h3>
+                            <p>Vino la cel mai mare LAN Party din acest sezon! Testează cele mai noi laptopuri de gaming, participă la free-play 1v1 și câștigă accesorii de top.</p>
+                            <a href="#" class="btn-cyber-outline mt-2">Află Detalii</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-6">
+                    <div class="collab-card">
+                        <div class="collab-badge">Community Meeting</div>
+                        <div class="collab-visual-placeholder brand-orange red-bull-meeting">
+                        </div>
+                        <div class="collab-info p-4">
+                            <div class="collab-meta d-flex justify-content-between mb-2">
+                                <span class="collab-date"><i data-lucide="calendar" class="me-1"></i> 04 Iulie 2026</span>
+                                <span class="collab-location"><i data-lucide="map-pin" class="me-1"></i> LootZone Gaming Hub</span>
+                            </div>
+                            <h3>Red Bull Gaming Session</h3>
+                            <p>O zi plină de energie, discuții cu streameri locali și turnee rapide de consolă. Primele 50 de persoane primesc un welcome pack exclusiv.</p>
+                            <a href="#" class="btn-cyber-outline mt-2">Înregistrare Gratis</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="mt-5 pt-4">
+            <div class="d-flex align-items-center justify-content-center justify-content-md-start gap-3 mb-4">
+                <div class="section-accent-line line-orange d-none d-md-block"></div>
+                <h2 class="events-section-heading mb-0">Calendar Competitiv Cybersport</h2>
+            </div>
+
+            <div class="cyber-calendar-wrapper">
+                
+                <div class="calendar-row row align-items-center gy-3 p-4 mb-3 status-open">
+                    <div class="col-md-2 text-center text-md-start">
+                        <div class="calendar-date-box">
+                            <span class="day">28</span>
+                            <span class="month">MAI</span>
+                        </div>
+                    </div>
+                    <div class="col-md-4 text-center text-md-start">
+                        <span class="tournament-game-tag">Counter-Strike 2</span>
+                        <h4 class="tournament-name mb-1">LootZone Community Cup #1</h4>
+                        <p class="mb-0 small"><i data-lucide="users" class="me-1" style="width:14px;"></i> Format: 5v5 | Online</p>
+                    </div>
+                    <div class="col-md-3 text-center text-md-start">
+                        <div class="prize-pool-wrapper">
+                            <span class="d-block small">PREMII TOTAL</span>
+                            <span class="prize-sum">5,000 MDL</span>
+                        </div>
+                    </div>
+                    <div class="col-md-3 text-center text-md-end">
+                        <span class="status-indicator badge-open d-block mb-2">Înscrieri Deschise</span>
+                        <button class="btn-action-cyber">Înscrie Echipa</button>
+                    </div>
+                </div>
+
+                <div class="calendar-row row align-items-center gy-3 p-4 mb-3 status-live">
+                    <div class="col-md-2 text-center text-md-start">
+                        <div class="calendar-date-box">
+                            <span class="day">22</span>
+                            <span class="month">MAI</span>
+                        </div>
+                    </div>
+                    <div class="col-md-4 text-center text-md-start">
+                        <span class="tournament-game-tag game-valorant">Valorant</span>
+                        <h4 class="tournament-name mb-1">Valorant Radiant Clash Moldova</h4>
+                        <p class="mb-0 small"><i data-lucide="video" class="me-1" style="width:14px;"></i> Transmisiune: Twitch / YT</p>
+                    </div>
+                    <div class="col-md-3 text-center text-md-start">
+                        <div class="prize-pool-wrapper">
+                            <span class="d-block small">PREMII TOTAL</span>
+                            <span class="prize-sum text-pink">8,000 MDL</span>
+                        </div>
+                    </div>
+                    <div class="col-md-3 text-center text-md-end">
+                        <span class="status-indicator badge-live d-block mb-2"><span class="live-dot"></span> Acum în Desfășurare</span>
+                        <button class="btn-action-cyber btn-live-color">Urmărește Live</button>
+                    </div>
+                </div>
+
+                <div class="calendar-row row align-items-center gy-3 p-4 mb-5 status-ended">
+                    <div class="col-md-2 text-center text-md-start">
+                        <div class="calendar-date-box">
+                            <span class="day">10</span>
+                            <span class="month">MAI</span>
+                        </div>
+                    </div>
+                    <div class="col-md-4 text-center text-md-start">
+                        <span class="tournament-game-tag game-fc">EA Sports FC 26</span>
+                        <h4 class="tournament-name mb-1">1v1 King of the Pitch</h4>
+                        <p class="mb-0 small"><i data-lucide="award" class="me-1" style="width:14px;"></i> Câștigător: Alex_FC99</p>
+                    </div>
+                    <div class="col-md-3 text-center text-md-start">
+                        <div class="prize-pool-wrapper">
+                            <span class="d-block small">PREMII ACORDATE</span>
+                            <span class="prize-sum">2,500 MDL</span>
+                        </div>
+                    </div>
+                    <div class="col-md-3 text-center text-md-end">
+                        <span class="status-indicator badge-ended d-block mb-2">Turneu Finalizat</span>
+                        <button class="btn-action-cyber btn-ended-color" disabled>Vezi Brackets</button>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+    </div>
+
+    <footer class="footer-cyber">
+        <div class="container-xl">
+            <div class="row gy-4 mb-5 text-start">
+                <div class="col-lg-4 col-md-6">
+                    <div class="footer-brand-wrapper mb-3">
+                        <a href="../index.html" class="footer-logo-wrapper">
+                            <img src="../images/logo.png" alt="LootZone Logo" class="navbar-brand-img">
+                        </a>
+                    </div>
+                    <p class="brand-description mb-4">
+                        Marketplace-ul tău de încredere pentru produse gaming digitale. Skin-uri, valută, battle pass-uri și multe altele.
+                    </p>
+                    <div class="social-links-grid d-flex gap-2">
+                        <a href="#" class="social-icon-btn"><i data-lucide="facebook"></i></a>
+                        <a href="#" class="social-icon-btn"><i data-lucide="twitter"></i></a>
+                        <a href="#" class="social-icon-btn"><i data-lucide="instagram"></i></a>
+                        <a href="#" class="social-icon-btn"><i data-lucide="youtube"></i></a>
+                    </div>
+                </div>
+
+                <div class="col-lg-2 col-md-6 col-6 font-bebas-titles">
+                    <h4 class="footer-section-title">Navigare Rapidă</h4>
+                    <ul class="footer-links-list mb-0">
+                        <li><a href="../index.html">Acasă</a></li>
+                        <li><a href="catalog.html">Catalog</a></li>
+                        <li><a href="promotii.html">Promoții</a></li>
+                        <li><a href="evenimente.html">Evenimente</a></li>
+                        <li><a href="contacte.html">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-2 col-md-6 col-6 font-bebas-titles">
+                    <h4 class="footer-section-title">Categorii</h4>
+                    <ul class="footer-links-list mb-0">
+                        <li><a href="catalog.html?categorie=skinuri">Skin-uri</a></li>
+                        <li><a href="catalog.html?categorie=valuta">Valută In-Game</a></li>
+                        <li><a href="catalog.html?categorie=battle-pass">Battle Pass-uri</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-4 col-md-6 font-bebas-titles">
+                    <h4 class="footer-section-title">Contact</h4>
+                    <ul class="footer-contact-info mb-0">
+                        <li class="d-flex align-items-center gap-2 mb-2">
+                            <i data-lucide="mail" class="contact-vector-icon"></i>
+                            <a href="mailto:support@lootzone.md">support@lootzone.md</a>
+                        </li>
+                        <li class="d-flex align-items-center gap-2 mb-2">
+                            <i data-lucide="phone" class="contact-vector-icon"></i>
+                            <a href="tel:+37360123456">+373 (60) 123-456</a>
+                        </li>
+                        <li class="d-flex align-items-center gap-2">
+                            <i data-lucide="map-pin" class="contact-vector-icon"></i>
+                            <span>Chișinău, Moldova</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <hr class="footer-divider-line mb-4">
+
+            <div class="row align-items-center footer-bottom-text gy-2">
+                <div class="col-md-6 text-center text-md-start">
+                    <p class="mb-0">&copy; 2026 LootZone. Toate drepturile rezervate.</p>
+                </div>
+                <div class="col-md-6 text-center text-md-end">
+                    <div class="legal-links d-flex justify-content-center justify-content-md-end gap-3">
+                        <a href="#">Termeni și Condiții</a>
+                        <a href="#">Politica de Confidențialitate</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/cart-utils.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        LootCart.updateNavbarCounters();
+        lucide.createIcons();
+    </script>
+</body>
+</html>
+
+
+
+
+
+
+
+

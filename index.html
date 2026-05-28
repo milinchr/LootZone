@@ -1,0 +1,229 @@
+﻿<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LootZone | Echipează-te pentru Victorie</title>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="navbar navbar-expand-lg navbar-cyber fixed-top">
+        <div class="container-xl">
+            <a href="index.html" class="navbar-logo-wrapper">
+                <img src="images/logo.png" alt="LootZone Logo" class="navbar-brand-img">
+            </a>
+
+            <button class="navbar-toggler custom-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#lootzone-main-nav" aria-controls="lootzone-main-nav" aria-expanded="false" aria-label="Deschide meniul">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="lootzone-main-nav">
+                <ul class="nav-links mb-0">
+                    <li><a href="index.html" class="active">Acasă</a></li>
+                    <li><a href="pages/catalog.html">Catalog</a></li>
+                    <li><a href="pages/promotii.html">Promoții</a></li>
+                    <li><a href="pages/evenimente.html">Evenimente</a></li>
+                    <li><a href="pages/contacte.html">Contact</a></li>
+                </ul>
+
+                <div class="nav-icons d-flex align-items-center">
+                    <div class="icon-item" onclick="location.href='pages/cos.html'" title="Coș de cumpărături">
+                        <i data-lucide="shopping-cart" class="lucide-icon"></i>
+                        <span id="cart-count" class="badge-custom">0</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero-cyber">
+        <div class="hero-overlay"></div>
+        <div class="container-xl position-relative z-2">
+            <div class="row align-items-center gy-5">
+                <div class="col-lg-7 text-center text-lg-start">
+                    <span class="cyber-tag">Platformă Securizată de Gaming</span>
+                    <h1 class="hero-title">Echipează-te pentru<br><span class="gradient-text">Victorie</span></h1>
+                    <p class="hero-desc">Reîncărcare instantă direct în joc, skin-uri verificate și cele mai bune prețuri din regiune pentru platformele tale preferate.</p>
+                    <div class="hero-actions d-flex justify-content-center justify-content-lg-start gap-3">
+                        <a href="pages/catalog.html" class="btn-cyber neon">Către Catalog</a>
+                        <a href="pages/promotii.html" class="btn-cyber purple">Promoții</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-5">
+        <div class="container-xl">
+            <div class="row g-3 justify-content-center">
+                
+                <div class="col-6 col-md-4 col-lg-2">
+                    <div class="game-mini-card" onclick="location.href='pages/catalog.html?joc=Genshin Impact'">
+                        <img src="logos/logo_genshin.png" alt="Genshin Impact" class="game-brand-img">
+                    </div>
+                </div>
+                
+                <div class="col-6 col-md-4 col-lg-2">
+                    <div class="game-mini-card" onclick="location.href='pages/catalog.html?joc=Valorant'">
+                        <img src="logos/logo_valorant.png" alt="Valorant" class="game-brand-img">
+                    </div>
+                </div>
+                
+                <div class="col-6 col-md-4 col-lg-2">
+                    <div class="game-mini-card" onclick="location.href='pages/catalog.html?joc=Fortnite'">
+                        <img src="logos/logo_fortnite.png" alt="Fortnite" class="game-brand-img">
+                    </div>
+                </div>
+                
+                <div class="col-6 col-md-4 col-lg-2">
+                    <div class="game-mini-card" onclick="location.href='pages/catalog.html?joc=CS2'">
+                        <img src="logos/logo_cs2.png" alt="Counter-Strike 2" class="game-brand-img">
+                    </div>
+                </div>
+                
+                <div class="col-6 col-md-4 col-lg-2">
+                    <div class="game-mini-card" onclick="location.href='pages/catalog.html?joc=League of Legends'">
+                        <img src="logos/logo_lol.png" alt="League of Legends" class="game-brand-img">
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <div class="container-xl py-4">
+        
+        <section class="products-section mb-5">
+            <h2 class="section-heading">Produse Recomandate</h2>
+            <div id="featured-grid" class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4 g-4">
+                </div>
+        </section>
+
+        <section class="products-section mb-5">
+            <h2 class="section-heading">Cele Mai Cumpărate</h2>
+            <div id="best-sellers-grid" class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4 g-4">
+                </div>
+        </section>
+
+        <section class="products-section mb-5">
+            <h2 class="section-heading">Trending Acum</h2>
+            <div id="trending-grid" class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4 g-4">
+                </div>
+        </section>
+
+        <section class="promo-banner-cyber p-4 p-md-5 my-5">
+            <div class="row align-items-center">
+                <div class="col-md-8 text-center text-md-start">
+                    <h2 class="banner-title">Urmărește Reducerile CS2 & Valorant</h2>
+                    <p class="text-muted mb-4 mb-md-0">Abonează-te la ofertele noastre speciale și prinde reducerile Royal Purple de până la 40%.</p>
+                </div>
+                <div class="col-md-4 text-center text-md-end">
+                    <button class="btn-cyber neon" onclick="location.href='pages/promotii.html'">Vezi Oferte</button>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <footer class="footer-cyber">
+        <div class="container-xl">
+            <div class="row gy-4 mb-5 text-start">
+                
+                <div class="col-lg-4 col-md-6">
+                   <div class="footer-brand-wrapper mb-3">
+                        <a href="index.html" class="footer-logo-wrapper">
+                            <img src="images/logo.png" alt="LootZone Logo" class="footer-brand-img">
+                        </a>
+                    </div>
+                    <p class="brand-description mb-4">
+                        Marketplace-ul tău de încredere pentru produse gaming digitale. Skin-uri, valută, battle pass-uri și multe altele.
+                    </p>
+                    <div class="social-links-grid d-flex gap-2">
+                        <a href="#" class="social-icon-btn"><i data-lucide="facebook"></i></a>
+                        <a href="#" class="social-icon-btn"><i data-lucide="twitter"></i></a>
+                        <a href="#" class="social-icon-btn"><i data-lucide="instagram"></i></a>
+                        <a href="#" class="social-icon-btn"><i data-lucide="youtube"></i></a>
+                    </div>
+                </div>
+
+                <div class="col-lg-2 col-md-6 col-6 font-bebas-titles">
+                    <h4 class="footer-section-title">Navigare Rapidă</h4>
+                    <ul class="footer-links-list mb-0">
+                        <li><a href="index.html">Acasă</a></li>
+                        <li><a href="pages/catalog.html">Catalog</a></li>
+                        <li><a href="pages/promotii.html">Promoții</a></li>
+                        <li><a href="pages/evenimente.html">Evenimente</a></li>
+                        <li><a href="pages/contacte.html">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-2 col-md-6 col-6 font-bebas-titles">
+                    <h4 class="footer-section-title">Categorii</h4>
+                    <ul class="footer-links-list mb-0">
+                        <li><a href="pages/catalog.html?categorie=skinuri">Skin-uri</a></li>
+                        <li><a href="pages/catalog.html?categorie=valuta">Valută In-Game</a></li>
+                        <li><a href="pages/catalog.html?categorie=battle-pass">Battle Pass-uri</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-4 col-md-6 font-bebas-titles">
+                    <h4 class="footer-section-title">Contact</h4>
+                    <ul class="footer-contact-info mb-0">
+                        <li class="d-flex align-items-center gap-2 mb-2">
+                            <i data-lucide="mail" class="contact-vector-icon"></i>
+                            <a href="mailto:support@lootzone.md">support@lootzone.md</a>
+                        </li>
+                        <li class="d-flex align-items-center gap-2 mb-2">
+                            <i data-lucide="phone" class="contact-vector-icon"></i>
+                            <a href="tel:+37360123456">+373 (60) 123-456</a>
+                        </li>
+                        <li class="d-flex align-items-center gap-2">
+                            <i data-lucide="map-pin" class="contact-vector-icon"></i>
+                            <span>Chișinău, Moldova</span>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <hr class="footer-divider-line mb-4">
+
+            <div class="row align-items-center footer-bottom-text gy-2">
+                <div class="col-md-6 text-center text-md-start">
+                    <p class="mb-0">&copy; 2026 LootZone. Toate drepturile rezervate.</p>
+                </div>
+                <div class="col-md-6 text-center text-md-end">
+                    <div class="legal-links d-flex justify-content-center justify-content-md-end gap-3">
+                        <a href="#">Termeni și Condiții</a>
+                        <a href="#">Politica de Confidențialitate</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="data/database.js"></script>
+    <script src="js/cart-utils.js"></script>
+    <script src="js/main.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Inițializează iconițele Lucide după încărcarea paginii.
+        lucide.createIcons();
+    </script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+

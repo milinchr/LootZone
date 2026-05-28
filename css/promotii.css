@@ -1,0 +1,169 @@
+/* Stiluri pentru pagina promoții: campanii active și carduri cu produse reduse. */
+
+body {
+    position: relative;
+    background-color: #0b0f11;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+body::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    background: url('../images/promotii_bg.png') no-repeat center center;
+    background-size: cover;
+    opacity: 0.07; 
+    z-index: -2;   
+    pointer-events: none;
+}
+
+.promotions-page-wrapper {
+    padding-top: 8.5rem;
+    padding-bottom: 6rem;
+    position: relative;
+    z-index: 5;
+}
+
+.promotions-main-title {
+    font-size: 3rem;
+    color: #fff;
+    text-transform: uppercase;
+}
+
+.promo-group-wrapper {
+    margin-bottom: 6rem;
+}
+
+.big-promo-card {
+    position: relative;
+    border: 1px solid rgba(96, 69, 244, 0.4);
+    border-radius: 16px;
+    padding: 3rem;
+    margin-bottom: 2.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    overflow: hidden;
+    background: url('../images/promotii_card1.png') no-repeat top right;
+    background-size: cover;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.6);
+}
+
+.big-promo-card.promo-card-progress {
+    background-image: url('../images/promotii_card2.png');
+    background-position: center center;
+}
+
+.big-promo-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background:
+        linear-gradient(135deg, rgba(96, 69, 244, 0.18) 0%, rgba(22, 29, 33, 0.55) 100%),
+        linear-gradient(90deg, 
+        rgba(17, 22, 26, 1) 0%, 
+        rgba(17, 22, 26, 0.82) 35%, 
+        rgba(17, 22, 26, 0.12) 70%, 
+        rgba(17, 22, 26, 0.08) 100%),
+        radial-gradient(circle at 86% 10%, rgba(96, 69, 244, 0.14) 0%, transparent 38%);
+    opacity: 1; 
+    z-index: 1;
+    pointer-events: none;
+}
+
+.promo-info {
+    position: relative;
+    z-index: 2;
+    max-width: 550px;
+}
+
+.promo-tag {
+    background: #543fd3; 
+    color: white;
+    padding: 6px 14px;
+    border-radius: 4px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    margin-bottom: 1.5rem;
+    display: inline-block;
+    letter-spacing: 0.8px;
+}
+
+.promo-info h2 {
+    font-family: 'Bebas Neue', cursive;
+    font-size: 3.8rem;
+    color: white;
+    line-height: 1;
+    margin-bottom: 1.2rem;
+    letter-spacing: 1px;
+}
+
+.promo-info p {
+    color: rgba(255, 255, 255, 0.5); 
+    font-size: 1.1rem;
+    line-height: 1.5;
+    margin-bottom: 2.5rem;
+}
+
+.promo-timer {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+    color: #543fd3;
+    font-family: 'Bebas Neue', cursive;
+    font-size: 1.4rem;
+    letter-spacing: 0.5px;
+}
+
+.timer-box {
+    background: #0f1316;
+    padding: 6px 14px;
+    border-radius: 6px;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    color: white;
+    font-size: 1.3rem;
+}
+
+.promo-products-row {
+    padding-left: 1rem;
+    border-left: 2px solid rgba(96, 69, 244, 0.2);
+}
+
+.premium-card {
+    background: #13191c;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 12px;
+    padding: 20px;
+    transition: all 0.3s ease;
+}
+
+.card-visual {
+    height: 160px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 15px;
+    position: relative;
+}
+
+.card-visual img {
+    max-height: 100%;
+    max-width: 100%;
+    object-fit: contain;
+}
+
+.promo-products-row .card-visual::before {
+    opacity: 0 !important;
+    transition: opacity 0.35s ease, background 0.35s ease !important;
+}
+
+.promo-products-row .premium-card:hover .card-visual::before {
+    opacity: 1 !important;
+}
+
+

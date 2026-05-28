@@ -1,0 +1,239 @@
+/* Stiluri pentru pagina produs: prezentare, specificații și acțiuni de cumpărare. */
+
+body {
+    background-color: #0b0e11;
+    color: #ffffff;
+    font-family: 'Open Sans', sans-serif;
+}
+
+.product-page-wrapper {
+    margin-top: 140px !important;
+    margin-bottom: 160px !important; 
+    min-height: 80vh;
+}
+
+.cyber-breadcrumbs {
+    font-size: 0.8rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+.cyber-breadcrumbs a {
+    color: rgba(255, 255, 255, 0.4);
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+.cyber-breadcrumbs a:hover {
+    color: #00f2fe;
+}
+.cyber-breadcrumbs span {
+    color: #ffffff;
+}
+.bread-arrow {
+    width: 12px;
+    height: 12px;
+    margin: 0 4px;
+    color: rgba(255, 255, 255, 0.2);
+}
+
+.product-image-container {
+    position: relative;
+    width: 100%;
+}
+
+.product-main-visual {
+    background-color: #11171a;
+    border: 1px solid rgba(255, 255, 255, 0.04);
+    border-radius: 12px;
+    aspect-ratio: 1 / 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.cyan-glow-effect {
+    box-shadow: inset 0 0 30px rgba(0, 242, 254, 0.03);
+    border-color: rgba(0, 242, 254, 0.1);
+}
+
+.product-image-hover-shell {
+    transition: transform 0.35s ease;
+}
+
+.product-detail-img {
+    max-height: 420px;
+    width: auto;
+    max-width: 90%;
+    object-fit: contain;
+    filter: drop-shadow(0 18px 30px rgba(0, 0, 0, 0.45));
+    transform: translateZ(0) scale(1);
+    transition: transform 0.45s ease, filter 0.45s ease;
+}
+
+.product-main-visual::before {
+    content: "";
+    position: absolute;
+    inset: -40% -50%;
+    background: radial-gradient(circle, rgba(120, 60, 255, 0.2) 0%, rgba(120, 60, 255, 0) 60%);
+    transform: translateX(-10%);
+    opacity: 0;
+    transition: opacity 0.45s ease, transform 0.55s ease;
+    pointer-events: none;
+}
+
+.product-image-hover-shell:hover .product-main-visual::before {
+    opacity: 1;
+    transform: translateX(10%);
+}
+
+.product-image-hover-shell:hover .product-detail-img {
+    transform: scale(1.06) rotate(-1.2deg);
+    filter: drop-shadow(0 24px 40px rgba(120, 60, 255, 0.35));
+}
+
+.game-watermark {
+    position: absolute;
+    bottom: 1.5rem;
+    left: 1.5rem;
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 2rem;
+    color: rgba(255, 255, 255, 0.03);
+    letter-spacing: 1px;
+}
+
+.product-image-container .card-discount-badge {
+    top: 1rem;
+    left: 1rem;
+    z-index: 12;
+}
+
+.game-category-tag {
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: #00f2fe;
+    letter-spacing: 1px;
+}
+
+.product-main-title {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 3rem;
+    letter-spacing: 1px;
+    margin-top: 0.25rem;
+    margin-bottom: 0.25rem;
+}
+
+.subtitle-micro {
+    font-size: 0.8rem;
+}
+
+.specs-table-container {
+    background-color: #11171a;
+    border-radius: 8px;
+    border: 1px solid rgba(255, 255, 255, 0.02);
+    overflow: hidden;
+}
+
+.specs-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 1.5rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.02);
+    font-size: 0.9rem;
+}
+
+.specs-row:nth-child(even) {
+    background-color: rgba(255, 255, 255, 0.01); 
+}
+
+.specs-row:last-child {
+    border-bottom: none;
+}
+
+.spec-label {
+    color: rgba(255, 255, 255, 0.4);
+    font-weight: 600;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.spec-value {
+    font-weight: 600;
+    color: #e2e8f0;
+}
+
+.text-rarity-immortal {
+    color: #e5c158; 
+    text-shadow: 0 0 10px rgba(229, 193, 88, 0.2);
+}
+
+.section-title-cyber {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 1.8rem;
+    letter-spacing: 1px;
+    margin-bottom: 1rem;
+    border-left: 3px solid #00f2fe;
+    padding-left: 10px;
+}
+
+.description-content-text p {
+    color: rgba(255, 255, 255, 0.65);
+    font-size: 0.95rem;
+    line-height: 1.7;
+    margin-bottom: 1.25rem;
+}
+
+.sticky-action-bar-fixed {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background-color: #11171a;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+    padding: 1rem 0;
+    z-index: 999;
+    box-shadow: 0 -10px 30px rgba(0, 0, 0, 0.5);
+}
+
+.sticky-price-label {
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: rgba(255, 255, 255, 0.4);
+    letter-spacing: 0.5px;
+}
+
+.sticky-price-amount {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 2.2rem;
+    color: #00f2fe;
+    line-height: 1;
+    text-shadow: 0 0 15px rgba(0, 242, 254, 0.2);
+}
+
+.btn-add-to-cart-sticky {
+    background: linear-gradient(135px, #00f2fe 0%, #4facfe 100%);
+    color: #0b0e11;
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 1.3rem;
+    letter-spacing: 1px;
+    border: none;
+    padding: 0 2.5rem;
+    height: 48px;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.25s ease;
+}
+
+.btn-add-to-cart-sticky:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 0 25px rgba(0, 242, 254, 0.4);
+}
+
+

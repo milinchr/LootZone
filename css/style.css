@@ -1,0 +1,648 @@
+/* Stiluri globale: elemente comune, layout și componente reutilizabile. */
+
+:root {
+    --bg-main: #0F1417;        
+    --bg-card: #161D21;        
+    --accent: #53E6D4;         
+    --promo: #6045F4;          
+    --text-main: #EBEBED;      
+    --text-dim: #7B8893;       
+    --transition-smooth: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+a:hover {
+    color: #53E6D4; 
+    text-decoration: none;
+}
+
+ul, ol {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    background-color: var(--bg-main);
+    color: var(--text-main);
+    font-family: 'Open Sans', sans-serif;
+    overflow-x: hidden;
+}
+
+h1, h2, h3, .btn-cyber {
+    font-family: 'Bebas Neue', cursive;
+    letter-spacing: 0.5px;
+}
+
+.container-xl {
+    padding-left: 2rem !important;
+    padding-right: 2rem !important;
+}
+
+.navbar-cyber {
+    background: rgba(15, 20, 23, 0.94);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(83, 230, 212, 0.08);
+    padding: 0.8rem 0;
+    z-index: 1050;
+}
+
+.navbar-cyber .container-xl {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+}
+
+.custom-toggler {
+    border: 1px solid rgba(83, 230, 212, 0.35);
+    border-radius: 8px;
+    padding: 0.35rem 0.55rem;
+}
+
+.custom-toggler:focus {
+    box-shadow: 0 0 0 0.2rem rgba(83, 230, 212, 0.2);
+}
+
+.custom-toggler .navbar-toggler-icon {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3E%3Cpath stroke='rgba(83, 230, 212, 0.95)' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
+}
+
+.navbar-logo-wrapper {
+    display: flex;
+    align-items: center;
+    height: 100%;
+    text-decoration: none;
+}
+
+.navbar-brand-img {
+    height: 40px; 
+    width: auto;
+    object-fit: contain;
+    transition: filter 0.3s ease, transform 0.3s ease;
+}
+
+.navbar-logo-wrapper:hover .navbar-brand-img {
+    transform: scale(1.02);
+    filter: drop-shadow(0 0 8px rgba(83, 230, 212, 0.6)); 
+}
+
+.footer-brand-wrapper {
+    display: flex;
+    align-items: center;
+}
+
+.footer-logo-wrapper {
+    display: inline-block;
+    text-decoration: none;
+}
+
+.footer-brand-img {
+    height: 45px; 
+    width: auto;
+    object-fit: contain;
+    filter: brightness(0.9); 
+    transition: filter 0.3s ease;
+}
+
+.footer-logo-wrapper:hover .footer-brand-img {
+    filter: brightness(1) drop-shadow(0 0 8px rgba(83, 230, 212, 0.4));
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 2rem;
+    align-items: center;
+}
+.nav-links a {
+    text-decoration: none;
+    color: var(--text-dim);
+    font-weight: 600;
+    font-size: 0.95rem;
+    text-transform: uppercase;
+    transition: var(--transition-smooth);
+}
+.nav-links a:hover, .nav-links a.active {
+    color: var(--accent);
+}
+
+.nav-icons {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+}
+.icon-item {
+    position: relative;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+.icon-item:hover { transform: scale(1.1); }
+.lucide-icon {
+    width: 24px;
+    height: 24px;
+    color: var(--text-main);
+}
+.icon-item:hover .lucide-icon {
+    color: var(--accent);
+}
+
+.badge-custom {
+    position: absolute;
+    top: -8px;
+    right: -10px;
+    background: var(--accent);
+    color: var(--bg-main);
+    font-size: 0.7rem;
+    font-weight: 700;
+    padding: 1px 6px;
+    border-radius: 10px;
+}
+
+.cyber-tag {
+    color: var(--accent);
+    font-size: 0.9rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    margin-bottom: 1rem;
+    display: block;
+}
+
+.gradient-text {
+    color: transparent;
+    -webkit-text-stroke: 1.5px var(--accent);
+    filter: drop-shadow(0 0 15px rgba(83, 230, 212, 0.3));
+}
+
+.btn-cyber {
+    padding: 0.8rem 2.5rem;
+    font-size: 1.4rem;
+    text-transform: uppercase;
+    text-decoration: none;
+    border-radius: 4px;
+    transition: var(--transition-smooth);
+    border: none;
+    cursor: pointer;
+    display: inline-block;
+}
+.btn-cyber.neon {
+    background: var(--accent);
+    color: var(--bg-main);
+}
+.btn-cyber.neon:hover {
+    box-shadow: 0 0 25px rgba(83, 230, 212, 0.5);
+    transform: translateY(-2px);
+}
+.btn-cyber.purple {
+    background: rgba(96, 69, 244, 0.15);
+    color: #fff;
+    border: 1px solid var(--promo);
+}
+.btn-cyber.purple:hover {
+    background: var(--promo);
+    box-shadow: 0 0 25px rgba(96, 69, 244, 0.4);
+}
+
+.game-mini-card {
+    background: var(--bg-card);
+    border: 1px solid rgba(255, 255, 255, 0.03);
+    padding: 1rem;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 85px; 
+    cursor: pointer;
+    transition: var(--transition-smooth);
+    overflow: hidden;
+    box-shadow: inset 0 0 20px rgba(0, 0, 0, 0.2);
+}
+
+.game-mini-card:hover {
+    border-color: var(--accent);
+    background: #1c262c;
+    transform: translateY(-4px);
+    box-shadow: 0 8px 24px rgba(83, 230, 212, 0.15);
+}
+
+.game-brand-img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain; 
+    filter: grayscale(20%) brightness(95%); 
+    transition: var(--transition-smooth);
+}
+
+.game-mini-card:hover .game-brand-img {
+    filter: grayscale(0%) brightness(110%) drop-shadow(0 0 8px rgba(255, 255, 255, 0.2));
+    transform: scale(1.03);
+}
+
+.section-heading {
+    font-size: 2.2rem;
+    margin-bottom: 2rem;
+    position: relative;
+    display: inline-block;
+}
+.section-heading::after {
+    content: '';
+    position: absolute;
+    width: 50%;
+    height: 3px;
+    background: var(--accent);
+    bottom: -6px;
+    left: 0;
+}
+
+.premium-card {
+    background: var(--bg-card);
+    border-radius: 8px;
+    border: 1px solid rgba(255,255,255,0.03);
+    overflow: hidden;
+    position: relative;
+    transition: var(--transition-smooth);
+    height: 100%;
+}
+.premium-card:hover {
+    border-color: var(--accent);
+    transform: translateY(-5px);
+}
+.card-discount-badge {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    background: var(--promo);
+    color: white;
+    font-size: 0.75rem;
+    padding: 3px 8px;
+    border-radius: 4px;
+    font-weight: bold;
+    z-index: 3;
+}
+.card-info { padding: 1.2rem; }
+.card-meta { color: var(--accent); font-size: 0.75rem; font-weight: 700; text-transform: uppercase; }
+.card-title { font-size: 1.1rem; margin: 0.3rem 0 1rem; color: #fff; }
+.card-footer { display: flex; justify-content: space-between; align-items: center; }
+.price-tag { font-size: 1.25rem; font-weight: 700; }
+
+.buy-btn-icon {
+    background: rgba(83, 230, 212, 0.1);
+    color: var(--accent);
+    width: 38px;
+    height: 38px;
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: var(--transition-smooth);
+    border: none;
+}
+.premium-card:hover .buy-btn-icon {
+    background: var(--accent);
+    color: var(--bg-main);
+}
+
+.banner-title { font-size: 2.5rem; color: #fff; }
+
+@keyframes floatY {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+}
+
+footer {
+    background: #090d0f;
+    border-top: 1px solid rgba(255,255,255,0.02);
+}
+
+.footer-cyber {
+    background-color: #0B1012 !important;
+    padding: 4rem 0 2rem 0 !important;
+    color: #7B8893 !important;
+}
+
+.footer-cyber a {
+    color: #7B8893 !important;
+    text-decoration: none !important;
+    font-family: 'Open Sans', sans-serif !important;
+    font-size: 0.95rem !important;
+}
+
+.footer-cyber a:hover {
+    color: #53E6D4 !important;
+}
+
+.footer-section-title {
+    font-family: 'Bebas Neue', cursive !important;
+    color: #53E6D4 !important;
+    font-size: 1.4rem !important;
+    text-transform: uppercase !important;
+    letter-spacing: 1px !important;
+    margin-bottom: 1.2rem !important;
+}
+
+.footer-links-list, .footer-contact-info {
+    list-style: none !important;
+    padding-left: 0 !important;
+}
+
+.footer-links-list li, .footer-contact-info li {
+    margin-bottom: 0.6rem !important;
+    color: #7B8893 !important;
+}
+
+.hero-cyber {
+    position: relative;
+    min-height: clamp(520px, 72vh, 760px); 
+    width: 100%;
+    display: flex;
+    align-items: center;
+    background-image: url('../images/hero-wallpaper.jpg'); 
+    background-size: cover;
+    background-position: center 18%;
+    background-repeat: no-repeat;
+    background-attachment: fixed; 
+    overflow: hidden;
+    padding: 100px 0 56px 0; 
+}
+
+.hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    
+    
+    background: linear-gradient(rgba(11, 14, 17, 0.75), rgba(11, 14, 17, 0.75)),
+                linear-gradient(to top, #0b0e11 0%, rgba(11, 14, 17, 0) 60%),
+                url('../images/hero.png');
+    background-repeat: no-repeat, no-repeat, no-repeat;
+    background-size: auto, auto, cover;
+    background-position: center center, bottom center, center 18%;
+    z-index: 1;
+}
+
+.position-relative.z-2 {
+    z-index: 2 !important;
+}
+
+.hero-title {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: clamp(2.8rem, 6vw, 5.4rem);
+    line-height: 1.05;
+    color: #ffffff;
+    letter-spacing: 1px;
+    margin-bottom: 1.2rem;
+}
+
+.hero-desc {
+    font-size: clamp(1rem, 1.6vw, 1.2rem);
+    color: rgba(255, 255, 255, 0.75); 
+    max-width: 620px;
+    margin-bottom: 2rem;
+}
+
+.card-visual {
+    height: 180px; 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: visible; 
+    padding: 15px;
+}
+
+.product-transparent-img {
+    max-height: 100%;
+    max-width: 100%;
+    object-fit: contain;
+    transition: transform 0.4s cubic-bezier(0.25, 1, 0.5, 1), 
+                filter 0.4s ease-in-out;
+    
+    filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.3));
+    position: relative;
+    z-index: 1;
+}
+
+.premium-card:hover .product-transparent-img {
+    
+    transform: translateY(-3px) scale(1.05);
+    
+    
+    filter: drop-shadow(0 10px 20px rgba(0, 229, 255, 0.5)) 
+            drop-shadow(0 2px 4px rgba(0, 0, 0, 0.4));
+}
+
+.card-visual::before {
+    content: '';
+    position: absolute;
+    width: 100px;
+    height: 100px;
+    background: radial-gradient(circle, rgba(0, 229, 255, 0.08) 0%, rgba(0,0,0,0) 70%);
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 0;
+    transition: background 0.4s ease;
+}
+
+.premium-card:hover .card-visual::before {
+    background: radial-gradient(circle, rgba(0, 229, 255, 0.15) 0%, rgba(0,0,0,0) 70%);
+}
+
+.promo-banner-cyber {
+    position: relative;
+    background-color: #0b0e11; 
+    border-radius: 12px;
+    overflow: hidden;
+    z-index: 1;
+    border: 1px solid rgba(83, 230, 212, 0.1); 
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+.promo-banner-cyber::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    
+    background-image: 
+        linear-gradient(90deg, rgba(23, 16, 38, 0.85) 0%, rgba(11, 14, 17, 0.6) 100%), 
+        url('../images/card-reduceri.jpg'); 
+    background-size: cover;
+    background-position: center right; 
+    opacity: 0.35; 
+    z-index: -1;
+    transition: opacity 0.4s ease;
+}
+
+.promo-banner-cyber:hover::before {
+    opacity: 0.45; 
+}
+
+.promo-banner-cyber .banner-title {
+    color: #ffffff;
+    font-weight: 700;
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.8);
+}
+
+.promo-banner-cyber .text-muted {
+    color: #b0b8be !important; 
+    text-shadow: 0 1px 5px rgba(0, 0, 0, 0.8);
+}
+
+@media (min-width: 1600px) {
+    .hero-cyber {
+        min-height: 78vh;
+        padding: 110px 0 64px 0;
+        background-position: center 14%;
+    }
+
+    .hero-desc {
+        max-width: 720px;
+    }
+}
+
+@media (max-width: 1199.98px) {
+    .hero-cyber {
+        background-attachment: scroll; 
+        min-height: auto;
+        padding: 95px 0 52px 0;
+        background-position: center 22%;
+    }
+}
+
+@media (max-width: 991.98px) {
+    .navbar-cyber .container-xl {
+        flex-wrap: wrap;
+    }
+
+    .navbar-cyber .navbar-collapse {
+        width: 100%;
+        margin-top: 0.85rem;
+        padding: 0.9rem 1rem;
+        border: 1px solid rgba(83, 230, 212, 0.16);
+        border-radius: 10px;
+        background: rgba(11, 16, 19, 0.97);
+    }
+
+    .nav-links {
+        width: 100%;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.65rem;
+    }
+
+    .nav-links a {
+        display: inline-block;
+        font-size: 1rem;
+        padding: 0.15rem 0;
+    }
+
+    .nav-icons {
+        margin-top: 0.7rem;
+        justify-content: flex-start;
+    }
+
+    .hero-cyber {
+        min-height: auto;
+        padding: 88px 0 44px 0;
+        background-position: center 26%;
+    }
+
+    .hero-actions {
+        flex-wrap: wrap;
+    }
+
+    .btn-cyber {
+        width: 100%;
+        text-align: center;
+        padding: 0.85rem 1.2rem;
+    }
+}
+
+.lootzone-toast-wrap {
+    position: fixed;
+    top: 92px;
+    right: 20px;
+    z-index: 3000;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    pointer-events: none;
+}
+
+@media (min-width: 992px) {
+    .navbar-cyber .navbar-logo-wrapper {
+        min-width: 170px;
+    }
+
+    .navbar-cyber .navbar-collapse {
+        display: flex !important;
+        align-items: center;
+        justify-content: space-between;
+        gap: 1.5rem;
+        flex: 1;
+    }
+
+    .navbar-cyber .nav-links {
+        flex: 1;
+        justify-content: center;
+        margin: 0;
+    }
+
+    .navbar-cyber .nav-icons {
+        min-width: 170px;
+        justify-content: flex-end;
+        margin-left: 0;
+    }
+}
+
+.lootzone-toast {
+    min-width: 260px;
+    max-width: 360px;
+    padding: 12px 14px;
+    border-radius: 10px;
+    background: rgba(16, 23, 27, 0.96);
+    border: 1px solid rgba(83, 230, 212, 0.25);
+    box-shadow: 0 14px 30px rgba(0, 0, 0, 0.45);
+    color: #eaf9f6;
+    font-size: 0.92rem;
+    line-height: 1.35;
+    transform: translateY(-8px);
+    opacity: 0;
+    animation: lootzoneToastIn 240ms ease forwards;
+}
+
+.lootzone-toast.is-success {
+    border-left: 4px solid var(--accent);
+}
+
+.lootzone-toast.fade-out {
+    animation: lootzoneToastOut 220ms ease forwards;
+}
+
+@keyframes lootzoneToastIn {
+    to { transform: translateY(0); opacity: 1; }
+}
+
+@keyframes lootzoneToastOut {
+    to { transform: translateY(-6px); opacity: 0; }
+}
+
+
